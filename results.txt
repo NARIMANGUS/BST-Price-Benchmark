@@ -1,0 +1,17 @@
+Java 21.0.12.1; loaded 500,000 rows in 233.686 ms
+Ordinary insertion on sorted prefixes (no shortcut):
+n=  1000 height(nodes)=  1000 insertion_ms=     1.738
+n=  5000 height(nodes)=  5000 insertion_ms=    20.731
+n= 10000 height(nodes)= 10000 insertion_ms=    58.934
+n= 20000 height(nodes)= 20000 insertion_ms=   234.693
+
+Worst-case search of last SKU (median microseconds per lookup):
+n,bst_visits,bst_us,balanced_bst_visits,balanced_bst_us,treemap_visits,treemap_us
+10000,10000,24.055,13,0.010,24,0.034
+50000,50000,115.950,15,0.017,29,0.041
+100000,100000,215.524,16,0.012,31,0.036
+250000,250000,474.314,17,0.011,33,0.039
+500000,500000,681.273,18,0.012,35,0.046
+Missing SKU 500001: BST=500000 visits, TreeMap=35 visits
+Duplicate offers SKU 500000: initial=38073, cheaper=19036, expensive=38173, min=19036 cents
+All checks passed.
